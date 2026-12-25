@@ -1,0 +1,48 @@
+﻿[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Build Order:
+[INFO] -------------------< ma.projet:evaluation-hibernate >-------------------
+[INFO] Building evaluation-hibernate 1.0-SNAPSHOT                         [1/4]
+[INFO] --------------------------------[ pom ]---------------------------------
+[INFO] ---------------------< ma.projet:exercice1-stock >----------------------
+[INFO] Building exercice1-stock 1.0-SNAPSHOT                              [2/4]
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] --- resources:3.3.1:resources (default-resources) @ exercice1-stock ---
+[INFO] --- compiler:3.13.0:compile (default-compile) @ exercice1-stock ---
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ exercice1-stock ---
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ exercice1-stock ---
+[INFO] --- surefire:3.1.2:test (default-test) @ exercice1-stock ---
+[INFO] -------------------------------------------------------
+[INFO] -------------------------------------------------------
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.750 s -- in ma.projet.StockTest
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0
+[INFO] --------------------< ma.projet:exercice2-projets >---------------------
+[INFO] Building exercice2-projets 1.0-SNAPSHOT                            [3/4]
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] --- resources:3.3.1:resources (default-resources) @ exercice2-projets ---
+[INFO] --- compiler:3.13.0:compile (default-compile) @ exercice2-projets ---
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ exercice2-projets ---
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ exercice2-projets ---
+[INFO] --- surefire:3.1.2:test (default-test) @ exercice2-projets ---
+[INFO] -------------------------------------------------------
+[INFO] -------------------------------------------------------
+[INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.982 s -- in ma.projet.ProjetsTest
+[INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0
+[INFO] -------------------< ma.projet:exercice3-etatcivil >--------------------
+[INFO] Building exercice3-etatcivil 1.0-SNAPSHOT                          [4/4]
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] --- resources:3.3.1:resources (default-resources) @ exercice3-etatcivil ---
+[INFO] --- compiler:3.13.0:compile (default-compile) @ exercice3-etatcivil ---
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ exercice3-etatcivil ---
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ exercice3-etatcivil ---
+[INFO] --- surefire:3.1.2:test (default-test) @ exercice3-etatcivil ---
+[INFO] -------------------------------------------------------
+[INFO] -------------------------------------------------------
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.001 s -- in ma.projet.EtatCivilTest
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Summary for evaluation-hibernate 1.0-SNAPSHOT:
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  11.188 s
+[INFO] ------------------------------------------------------------------------

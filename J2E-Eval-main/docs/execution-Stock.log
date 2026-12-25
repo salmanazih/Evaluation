@@ -1,0 +1,68 @@
+﻿=== 1. Creating categories ===
+Category{id=1, name='Computer'}
+Category{id=2, name='Office'}
+
+=== 2. Creating products ===
+Product{id=1, reference='ES12', price=120.0, category=Computer}
+Product{id=2, reference='ZR85', price=100.0, category=Computer}
+Product{id=3, reference='EE85', price=200.0, category=Computer}
+Product{id=4, reference='OF90', price=80.0, category=Office}
+Product{id=5, reference='NB45', price=350.0, category=Office}
+
+=== 3. Creating orders ===
+Order{id=1, date=14 March 2013} / Order{id=2, date=20 April 2013} / Order{id=3, date=05 June 2013}
+
+=== 4. Creating order lines ===
+Lines saved successfully.
+
+=== 5. Displaying products by category (named query) ===
+List of products in category 1:
+Reference  Price      Category
+EE85       200 DH     Computer
+ES12       120 DH     Computer
+ZR85       100 DH     Computer
+List of products in category 2:
+Reference  Price      Category
+NB45       350 DH     Office
+OF90       80 DH      Office
+
+=== 6. Displaying the products of a given order ===
+Order: 1     Date: 14 March 2013
+List of products:
+Reference  Price      Quantity
+EE85   200 DH   5
+ES12   120 DH   7
+ZR85   100 DH   14
+
+=== 7. Displaying products ordered between two dates ===
+Products ordered between 01/01/2013 and 31/12/2013:
+Order  Date                 Reference  Price      Quantity
+1      14 March 2013         EE85       200 DH     5
+1      14 March 2013         ES12       120 DH     7
+1      14 March 2013         ZR85       100 DH     14
+2      20 April 2013        NB45       350 DH     1
+2      20 April 2013        OF90       80 DH      3
+3      05 June 2013         ES12       120 DH     2
+
+=== 8. Products whose price is greater than 100 DH (named query) ===
+Products whose price is greater than 100 DH (named query):
+NB45       350 DH     Office
+EE85       200 DH     Computer
+ES12       120 DH     Computer
+
+=== 9. Verifying the generic IDao CRUD ===
+create  : true
+findById: Category{id=3, name='Temporary category'}
+update  : true
+after   : Category{id=3, name='Renamed category'}
+delete  : true
+after delete : null
+findAll categories : [Category{id=2, name='Office'}, Category{id=1, name='Computer'}]
+
+=== 10. Final database content ===
+Number of products: 5
+Product{id=3, reference='EE85', price=200.0, category=Computer}
+Product{id=1, reference='ES12', price=120.0, category=Computer}
+Product{id=5, reference='NB45', price=350.0, category=Office}
+Product{id=4, reference='OF90', price=80.0, category=Office}
+Product{id=2, reference='ZR85', price=100.0, category=Computer}

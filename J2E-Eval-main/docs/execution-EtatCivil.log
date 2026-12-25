@@ -1,0 +1,85 @@
+﻿=== 1. Creating 10 women ===
+Woman created: RAMI SALIMA (born on 12/03/1968)
+Woman created: ZAHRA FATIMA (born on 20/07/1975)
+Woman created: BENANI KHADIJA (born on 05/11/1972)
+Woman created: MOUSSAOUI AICHA (born on 18/02/1980)
+Woman created: TAZI ZINEB (born on 30/09/1978)
+Woman created: IDRISSI MERIEM (born on 14/06/1983)
+Woman created: BARAKA LATIFA (born on 02/04/1979)
+Woman created: OUAZZANI HAFSA (born on 25/12/1985)
+Woman created: BOUAZZA SAMIRA (born on 09/08/1988)
+Woman created: KETTANI AMINA (born on 17/05/1990)
+10 women saved: 10
+
+=== 2. Creating 5 men ===
+Man created  : SAFI SAID (born on 03/01/1965)
+Man created  : BENJELLOUN KARIM (born on 22/09/1970)
+Man created  : ALAOUI OMAR (born on 11/07/1974)
+Man created  : TAZI RACHID (born on 28/02/1982)
+Man created  : ELIDRISSI HAMZA (born on 06/10/1986)
+5 men saved: 5
+
+=== 3. Creating marriages ===
+Marriage{husband=SAFI SAID, wife=RAMI SALIMA, from 03/09/1990 to 31/12/2000, children=4}
+Marriage{husband=BENJELLOUN KARIM, wife=BENANI KHADIJA, from 12/03/2001 to 30/06/2002, children=1}
+Marriage{husband=SAFI SAID, wife=ZAHRA FATIMA, from 15/06/2001 to -, children=2}
+Marriage{husband=BENJELLOUN KARIM, wife=MOUSSAOUI AICHA, from 20/07/2002 to 15/04/2003, children=0}
+Marriage{husband=BENJELLOUN KARIM, wife=TAZI ZINEB, from 05/05/2003 to 20/08/2004, children=1}
+Marriage{husband=BENJELLOUN KARIM, wife=IDRISSI MERIEM, from 10/09/2004 to -, children=2}
+Marriage{husband=ALAOUI OMAR, wife=BARAKA LATIFA, from 01/01/2005 to 12/12/2007, children=3}
+Marriage{husband=ALAOUI OMAR, wife=OUAZZANI HAFSA, from 20/02/2008 to -, children=1}
+Marriage{husband=TAZI RACHID, wife=RAMI SALIMA, from 10/10/2010 to -, children=1}
+Marriage{husband=ELIDRISSI HAMZA, wife=BENANI KHADIJA, from 05/05/2012 to -, children=3}
+Marriage{husband=TAZI RACHID, wife=BOUAZZA SAMIRA, from 18/08/2014 to -, children=0}
+
+=== 4. List of women ===
+Num   Woman                  Birth date     Marriages
+7     BARAKA LATIFA          02/04/1979     1
+3     BENANI KHADIJA         05/11/1972     2
+9     BOUAZZA SAMIRA         09/08/1988     1
+6     IDRISSI MERIEM         14/06/1983     1
+10    KETTANI AMINA          17/05/1990     0
+4     MOUSSAOUI AICHA        18/02/1980     1
+8     OUAZZANI HAFSA         25/12/1985     1
+1     RAMI SALIMA            12/03/1968     2
+5     TAZI ZINEB             30/09/1978     1
+2     ZAHRA FATIMA           20/07/1975     1
+
+=== 5. Oldest woman ===
+RAMI SALIMA born on 12/03/1968
+
+=== 6. Wives of a man between two dates ===
+Wives of SAFI SAID married between 01/01/1990 and 31/12/2005:
+Num   Woman                  Start date
+1     RAMI SALIMA            03/09/1990
+2     ZAHRA FATIMA           15/06/2001
+
+=== 7. Number of children of a woman between two dates (named native query) ===
+Number of children of RAMI SALIMA between 01/01/1990 and 31/12/2000: 4
+Number of children of BENANI KHADIJA between 01/01/2010 and 31/12/2020: 3
+
+=== 8. Women married at least twice (named query) ===
+Women married at least twice (named query): 2
+Num   Woman                  Marriages
+1     BENANI KHADIJA         2
+2     RAMI SALIMA            2
+
+=== 9. Number of men married to four women between two dates (Criteria API) ===
+Number of men married to 4 women between 01/01/2001 and 31/12/2006: 1
+
+=== 10. Marriages of a man with details (required format) ===
+Name: SAFI SAID
+Ongoing Marriages:
+1. Wife: RAMI SALIMA Start Date: 03/09/1990 Children Count: 4
+2. Wife: ZAHRA FATIMA Start Date: 15/06/2001 Children Count: 2
+
+=== 11. Verifying the generic IDao CRUD ===
+create  : true
+findById: Woman{id=11, name='TEST Temporary'}
+update  : true
+after   : Woman{id=11, name='MODIFIED Temporary'}
+delete  : true
+after delete : null
+
+=== 12. Final database content ===
+Women: 10 / Men: 5 / Marriages: 11

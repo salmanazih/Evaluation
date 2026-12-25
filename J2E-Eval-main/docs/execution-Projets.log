@@ -1,0 +1,112 @@
+﻿=== 1. Creating employees ===
+Employee{id=1, name='ALAMI Ahmed'}
+Employee{id=2, name='BENNANI Sara'}
+Employee{id=3, name='CHAKIR Youssef'}
+Employee{id=4, name='DAHBI Nadia'}
+
+=== 2. Creating projects ===
+Project{id=1, name='Website redesign', startDate=05 January 2013}
+Project{id=2, name='Mobile application', startDate=20 January 2013}
+Project{id=3, name='Database migration', startDate=01 February 2013}
+Project{id=4, name='Stock management', startDate=14 January 2013}
+Projects of DAHBI Nadia: [Project{id=4, name='Stock management', startDate=14 January 2013}]
+
+=== 3. Creating tasks (planned dates + actual dates) ===
+Task{id=1, name='Analysis', price=1200.0} -> project 4
+Task{id=2, name='Development', price=8500.0} -> project 4
+Task{id=3, name='Testing', price=900.0} -> project 4
+Task{id=4, name='Analysis', price=1500.0} -> project 1
+Task{id=5, name='Integration', price=4200.0} -> project 1
+Task{id=6, name='Design', price=2000.0} -> project 2
+Task{id=7, name='Development', price=12000.0} -> project 2
+Task{id=8, name='Audit', price=1100.0} -> project 3
+Task{id=9, name='Execution', price=600.0} -> project 3
+Task{id=10, name='Acceptance', price=750.0} -> project 4
+
+=== 4. Assigning employees to tasks ===
+EmployeeTask{employee=DAHBI Nadia, task=Analysis, from 10/02/2013 to 20/02/2013}
+EmployeeTask{employee=ALAMI Ahmed, task=Analysis, from 10/02/2013 to 20/02/2013}
+EmployeeTask{employee=BENNANI Sara, task=Development, from 21/02/2013 to 25/03/2013}
+EmployeeTask{employee=CHAKIR Youssef, task=Testing, from 26/03/2013 to 10/04/2013}
+EmployeeTask{employee=ALAMI Ahmed, task=Analysis, from 05/02/2013 to 18/02/2013}
+EmployeeTask{employee=BENNANI Sara, task=Integration, from 19/02/2013 to 28/03/2013}
+EmployeeTask{employee=CHAKIR Youssef, task=Design, from 11/02/2013 to 01/03/2013}
+EmployeeTask{employee=DAHBI Nadia, task=Development, from 02/03/2013 to 28/05/2013}
+EmployeeTask{employee=ALAMI Ahmed, task=Audit, from 04/03/2013 to 22/03/2013}
+EmployeeTask{employee=BENNANI Sara, task=Execution, from 23/03/2013 to 12/04/2013}
+EmployeeTask{employee=CHAKIR Youssef, task=Acceptance, from 16/04/2013 to -}
+
+=== 5. Projects managed by an employee ===
+Projects managed by: DAHBI Nadia
+Num   Name                      Start date
+4     Stock management         14 January 2013
+
+=== 6. Planned tasks of a project ===
+Project: 4 Name: Stock management Start date: 14 January 2013
+List of planned tasks:
+Num   Name                Planned start    Planned end     Actual start    Actual end      Price
+1     Analysis            10/01/2013      05/02/2013      10/02/2013      20/02/2013      1200 DH
+2     Development         06/02/2013      30/03/2013      21/02/2013      25/03/2013      8500 DH
+3     Testing             01/04/2013      15/04/2013      26/03/2013      10/04/2013      900 DH
+10    Acceptance          16/04/2013      30/04/2013      -               -               750 DH
+
+=== 7. Completed tasks of a project (required format) ===
+Project: 4 Name: Stock management Start date: 14 January 2013
+List of tasks:
+Num   Name                Actual Start Date   Actual End Date
+1     Analysis            10/02/2013          20/02/2013
+2     Development         21/02/2013          25/03/2013
+3     Testing             26/03/2013          10/04/2013
+
+=== 8. Tasks completed by an employee ===
+Tasks completed by employee: BENNANI Sara
+Num   Name                Price        Actual start    Actual end
+5     Integration         4200 DH      19/02/2013      28/03/2013
+2     Development         8500 DH      21/02/2013      25/03/2013
+9     Execution           600 DH       23/03/2013      12/04/2013
+
+=== 9. Tasks whose price is greater than 1000 DH (named query) ===
+Tasks whose price is greater than 1000 DH (named query):
+Num   Name                Price        Project
+7     Development         12000 DH     Mobile application
+2     Development         8500 DH      Stock management
+5     Integration         4200 DH      Website redesign
+6     Design              2000 DH      Mobile application
+4     Analysis            1500 DH      Website redesign
+1     Analysis            1200 DH      Stock management
+8     Audit               1100 DH      Database migration
+
+=== 10. Tasks completed between two dates (named query) ===
+Tasks completed between 01/02/2013 and 31/03/2013:
+Num   Name                Actual start    Actual end      Price
+4     Analysis            05/02/2013      18/02/2013      1500 DH
+1     Analysis            10/02/2013      20/02/2013      1200 DH
+6     Design              11/02/2013      01/03/2013      2000 DH
+5     Integration         19/02/2013      28/03/2013      4200 DH
+2     Development         21/02/2013      25/03/2013      8500 DH
+8     Audit               04/03/2013      22/03/2013      1100 DH
+
+=== 11. Verifying the generic IDao CRUD ===
+create  : true
+findById: Project{id=5, name='Temporary project', startDate=01 June 2013}
+update  : true
+after   : Project{id=5, name='Renamed temporary project', startDate=01 June 2013}
+delete  : true
+after delete : null
+
+=== 12. Saved assignments ===
+Num   Employee             Task               Start           End
+1     DAHBI Nadia          Analysis           10/02/2013      20/02/2013
+2     ALAMI Ahmed          Analysis           10/02/2013      20/02/2013
+3     BENNANI Sara         Development        21/02/2013      25/03/2013
+4     CHAKIR Youssef       Testing            26/03/2013      10/04/2013
+5     ALAMI Ahmed          Analysis           05/02/2013      18/02/2013
+6     BENNANI Sara         Integration        19/02/2013      28/03/2013
+7     CHAKIR Youssef       Design             11/02/2013      01/03/2013
+8     DAHBI Nadia          Development        02/03/2013      28/05/2013
+9     ALAMI Ahmed          Audit              04/03/2013      22/03/2013
+10    BENNANI Sara         Execution          23/03/2013      12/04/2013
+11    CHAKIR Youssef       Acceptance         16/04/2013      -
+
+=== 13. Final database content ===
+Projects: 4 / Tasks: 10 / Employees: 4
